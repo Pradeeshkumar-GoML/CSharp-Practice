@@ -1,0 +1,14 @@
+D:\Projects C#\Library Management Service\bin\Debug\net10.0\Library Management Service.exe
+D:\Projects C#\Library Management Service\bin\Debug\net10.0\Library Management Service.deps.json
+D:\Projects C#\Library Management Service\bin\Debug\net10.0\Library Management Service.runtimeconfig.json
+D:\Projects C#\Library Management Service\bin\Debug\net10.0\Library Management Service.dll
+D:\Projects C#\Library Management Service\bin\Debug\net10.0\Library Management Service.pdb
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.AssemblyInfoInputs.cache
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.AssemblyInfo.cs
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.csproj.CoreCompileInputs.cache
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.dll
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\refint\Library Management Service.dll
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.pdb
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\Library Management Service.genruntimeconfig.cache
+D:\Projects C#\Library Management Service\obj\Debug\net10.0\ref\Library Management Service.dll
