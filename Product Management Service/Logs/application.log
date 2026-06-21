@@ -1,0 +1,18 @@
+[2026-06-21 21:19:39] [INFO] Application started
+[2026-06-21 21:19:39] [INFO] Initialized with default products
+[2026-06-21 21:19:55] [INFO] Retrieved 15 products
+[2026-06-21 21:21:46] [INFO] Saved 14 products to D:\Projects C#\Product Management Service\Data\products.json
+[2026-06-21 21:21:46] [INFO] Product deleted: Laptop Pro (ID: 1)
+[2026-06-21 21:21:52] [INFO] Retrieved 14 products
+[2026-06-21 21:25:16] [INFO] Retrieved 14 products
+[2026-06-21 21:25:20] [INFO] Application closed
+[2026-06-21 21:25:32] [INFO] Application started
+[2026-06-21 21:25:32] [INFO] Loaded 14 products
+[2026-06-21 21:25:34] [INFO] Retrieved 14 products
+[2026-06-21 21:26:48] [INFO] Application closed
+[2026-06-21 21:28:20] [INFO] Application started
+[2026-06-21 21:28:20] [INFO] Loaded 14 products
+[2026-06-21 21:28:22] [INFO] Retrieved 14 products
+[2026-06-21 21:28:45] [INFO] Saved 14 products to D:\Projects C#\Product Management Service\Data\products.json
+[2026-06-21 21:28:45] [INFO] Product updated: ID 2
+[2026-06-21 21:28:51] [INFO] Application closed

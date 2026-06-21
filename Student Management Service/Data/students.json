@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 1,
+    "Name": "Pradeesh",
+    "Grade": "A",
+    "ExternalData": "Friendship multiplies the good of life and divides the evil.",
+    "CreatedAt": "2026-06-21T15:21:44.0628275Z",
+    "UpdatedAt": "2026-06-21T15:25:47.5494708Z"
+  },
+  {
+    "Id": 2,
+    "Name": "Vasanth",
+    "Grade": "B",
+    "ExternalData": "Adopt the pace of nature: her secret is patience.",
+    "CreatedAt": "2026-06-21T15:25:38.0710195Z",
+    "UpdatedAt": "2026-06-21T15:28:34.3323669Z"
+  }
+]

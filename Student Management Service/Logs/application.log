@@ -1,0 +1,25 @@
+[2026-06-21 20:51:00] [INFO] Application started
+[2026-06-21 20:51:06] [INFO] Retrieved 0 students
+[2026-06-21 20:51:44] [INFO] Student added: Pradeesh (Grade: A)
+[2026-06-21 20:51:54] [INFO] Retrieved 1 students
+[2026-06-21 20:52:07] [WARNING] Failed to fetch quote: The SSL connection could not be established, see inner exception.
+[2026-06-21 20:52:09] [WARNING] Failed to fetch quote: The SSL connection could not be established, see inner exception.
+[2026-06-21 20:52:12] [WARNING] Failed to fetch quote: The SSL connection could not be established, see inner exception.
+[2026-06-21 20:52:12] [INFO] Enrichment completed
+[2026-06-21 20:53:22] [INFO] Application closed
+[2026-06-21 20:54:50] [INFO] Application started
+[2026-06-21 20:54:50] [INFO] Loaded 1 students
+[2026-06-21 20:54:53] [INFO] Retrieved 1 students
+[2026-06-21 20:55:38] [INFO] Saved 2 students to D:\Projects C#\Student Management Service\bin\Debug\net10.0\Data\students.json
+[2026-06-21 20:55:38] [INFO] Student added: Vasanth (Grade: A)
+[2026-06-21 20:55:47] [INFO] Student 2 enriched in 2459ms
+[2026-06-21 20:55:47] [INFO] Student 1 enriched in 2470ms
+[2026-06-21 20:55:47] [INFO] Saved 2 students to D:\Projects C#\Student Management Service\bin\Debug\net10.0\Data\students.json
+[2026-06-21 20:55:47] [INFO] Enrichment completed
+[2026-06-21 20:55:59] [INFO] Application closed
+[2026-06-21 20:58:12] [INFO] Application started
+[2026-06-21 20:58:12] [INFO] Loaded 2 students
+[2026-06-21 20:58:14] [INFO] Retrieved 2 students
+[2026-06-21 20:58:34] [INFO] Saved 2 students to D:\Projects C#\Student Management Service\Data\students.json
+[2026-06-21 20:58:34] [INFO] Student updated: ID 2
+[2026-06-21 20:58:38] [INFO] Application closed

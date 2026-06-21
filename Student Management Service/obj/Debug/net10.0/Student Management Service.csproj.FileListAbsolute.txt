@@ -1,0 +1,30 @@
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Student Management Service.exe
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Student Management Service.deps.json
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Student Management Service.runtimeconfig.json
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Student Management Service.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Student Management Service.pdb
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.AssemblyInfoInputs.cache
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.AssemblyInfo.cs
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.csproj.CoreCompileInputs.cache
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.sourcelink.json
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.dll
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\refint\Student Management Service.dll
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.pdb
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.genruntimeconfig.cache
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\ref\Student Management Service.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Http.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Projects C#\Student Management Service\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student Management Service.csproj.AssemblyReference.cache
+D:\Projects C#\Student Management Service\obj\Debug\net10.0\Student .8B4C1F06.Up2Date

@@ -1,0 +1,114 @@
+[
+  {
+    "Id": 2,
+    "Name": "Smartphone X",
+    "Price": 899.99,
+    "Category": "Electronics",
+    "CreatedAt": "2026-06-21T15:49:39.4968314Z",
+    "UpdatedAt": "2026-06-21T15:58:45.2000344Z"
+  },
+  {
+    "Id": 3,
+    "Name": "Wireless Headphones",
+    "Price": 199.99,
+    "Category": "Electronics",
+    "CreatedAt": "2026-06-21T15:49:39.4968316Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968316Z"
+  },
+  {
+    "Id": 4,
+    "Name": "Tablet",
+    "Price": 449.99,
+    "Category": "Electronics",
+    "CreatedAt": "2026-06-21T15:49:39.4968317Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968317Z"
+  },
+  {
+    "Id": 5,
+    "Name": "4K Monitor",
+    "Price": 399.99,
+    "Category": "Electronics",
+    "CreatedAt": "2026-06-21T15:49:39.4968318Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968318Z"
+  },
+  {
+    "Id": 6,
+    "Name": "Cotton T-Shirt",
+    "Price": 24.99,
+    "Category": "Clothing",
+    "CreatedAt": "2026-06-21T15:49:39.4968332Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968333Z"
+  },
+  {
+    "Id": 7,
+    "Name": "Denim Jeans",
+    "Price": 59.99,
+    "Category": "Clothing",
+    "CreatedAt": "2026-06-21T15:49:39.4968334Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968334Z"
+  },
+  {
+    "Id": 8,
+    "Name": "Leather Jacket",
+    "Price": 149.99,
+    "Category": "Clothing",
+    "CreatedAt": "2026-06-21T15:49:39.4968335Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968335Z"
+  },
+  {
+    "Id": 9,
+    "Name": "Running Shoes",
+    "Price": 99.99,
+    "Category": "Clothing",
+    "CreatedAt": "2026-06-21T15:49:39.4968336Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968336Z"
+  },
+  {
+    "Id": 10,
+    "Name": "C# Programming Book",
+    "Price": 49.99,
+    "Category": "Books",
+    "CreatedAt": "2026-06-21T15:49:39.4968338Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968338Z"
+  },
+  {
+    "Id": 11,
+    "Name": "Clean Code",
+    "Price": 54.99,
+    "Category": "Books",
+    "CreatedAt": "2026-06-21T15:49:39.4968339Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968339Z"
+  },
+  {
+    "Id": 12,
+    "Name": ".NET Developer Guide",
+    "Price": 44.99,
+    "Category": "Books",
+    "CreatedAt": "2026-06-21T15:49:39.496834Z",
+    "UpdatedAt": "2026-06-21T15:49:39.496834Z"
+  },
+  {
+    "Id": 13,
+    "Name": "Design Patterns",
+    "Price": 59.99,
+    "Category": "Books",
+    "CreatedAt": "2026-06-21T15:49:39.4968341Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968341Z"
+  },
+  {
+    "Id": 14,
+    "Name": "Espresso Coffee Maker",
+    "Price": 129.99,
+    "Category": "Home",
+    "CreatedAt": "2026-06-21T15:49:39.4968342Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968342Z"
+  },
+  {
+    "Id": 15,
+    "Name": "LED Desk Lamp",
+    "Price": 39.99,
+    "Category": "Home",
+    "CreatedAt": "2026-06-21T15:49:39.4968343Z",
+    "UpdatedAt": "2026-06-21T15:49:39.4968343Z"
+  }
+]
